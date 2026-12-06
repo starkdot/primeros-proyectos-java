@@ -3,7 +3,7 @@
  *  Proyecto     : Cronómetro en Java
  *  Archivo      : Timer.java
  *  Autor        : Daniel S. P. (starkdot)
- *  GitHub       : https://github.com/tu-usuario/tu-repo
+ *  GitHub       : https://github.com/starkdot/primeros-proyectos-java
  *  Fecha        : 2026-12-06
  *  Basado en    : Proyecto "Timer en java" de sail3
  *                 https://gist.github.com/sail3/4aefe556532e6380cf78
